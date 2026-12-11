@@ -119,8 +119,8 @@ but one of the searches failed.
 
 | What | Endpoint | Price |
 |---|---|---|
-| A page of about 20 Douyin creators | [`douyin.xingtu.creators.search`](https://okdata.online/apis/douyin/xingtu/creators/search/?src=gh-china-kol-finder) | $0.004 |
-| A page of about 20 Xiaohongshu creators | [`xiaohongshu.pgy.creators.search`](https://okdata.online/apis/xiaohongshu/pgy/creators/search/?src=gh-china-kol-finder) | $0.04 |
+| A page of about 20 Douyin creators | [`douyin.xingtu.creators.search`](https://okdata.online/apis/douyin/xingtu/creators/search/?src=gh-china-kol-finder) | $0.005 |
+| A page of about 20 Xiaohongshu creators | [`xiaohongshu.pgy.creators.search`](https://okdata.online/apis/xiaohongshu/pgy/creators/search/?src=gh-china-kol-finder) | $0.045 |
 
 One topic on both platforms, one page each, is $0.044. Before calling anything the script reads the current
 prices from the public catalog (no key needed), prints the most the run can cost and refuses runs over `--budget`.
